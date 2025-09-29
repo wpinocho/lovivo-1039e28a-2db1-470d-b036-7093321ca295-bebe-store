@@ -2,95 +2,87 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Diseño para tienda de bebés - colores cálidos y suaves */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 253 252 251; /* Blanco cálido */
+    --foreground: 41 37 36; /* Marrón oscuro suave */
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 255 255 255;
+    --card-foreground: 41 37 36;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 255 255 255;
+    --popover-foreground: 41 37 36;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 244 114 182; /* Rosa bebé */
+    --primary-foreground: 255 255 255;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 219 234 254; /* Azul bebé suave */
+    --secondary-foreground: 30 58 138;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 250 250 249; /* Gris muy suave */
+    --muted-foreground: 120 113 108;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 254 240 138; /* Amarillo pastel */
+    --accent-foreground: 146 64 14;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 231 229 228;
+    --input: 231 229 228;
+    --ring: 244 114 182;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem; /* Bordes más redondeados para look tierno */
 
-    --sidebar-background: 0 0% 98%;
-
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 255 255 255;
+    --sidebar-foreground: 41 37 36;
+    --sidebar-primary: 244 114 182;
+    --sidebar-primary-foreground: 255 255 255;
+    --sidebar-accent: 250 250 249;
+    --sidebar-accent-foreground: 41 37 36;
+    --sidebar-border: 231 229 228;
+    --sidebar-ring: 244 114 182;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 41 37 36;
+    --foreground: 253 252 251;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 41 37 36;
+    --card-foreground: 253 252 251;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 41 37 36;
+    --popover-foreground: 253 252 251;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 244 114 182;
+    --primary-foreground: 255 255 255;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 68 64 60;
+    --secondary-foreground: 253 252 251;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 68 64 60;
+    --muted-foreground: 168 162 158;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 68 64 60;
+    --accent-foreground: 253 252 251;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 239 68 68;
+    --destructive-foreground: 253 252 251;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --border: 68 64 60;
+    --input: 68 64 60;
+    --ring: 244 114 182;
+
+    --sidebar-background: 41 37 36;
+    --sidebar-foreground: 253 252 251;
+    --sidebar-primary: 244 114 182;
+    --sidebar-primary-foreground: 255 255 255;
+    --sidebar-accent: 68 64 60;
+    --sidebar-accent-foreground: 253 252 251;
+    --sidebar-border: 68 64 60;
+    --sidebar-ring: 244 114 182;
   }
 }
 
@@ -101,5 +93,28 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Estilos personalizados para la tienda de bebés */
+@layer components {
+  .baby-gradient {
+    background: linear-gradient(135deg, rgb(244 114 182 / 0.1) 0%, rgb(219 234 254 / 0.1) 50%, rgb(254 240 138 / 0.1) 100%);
+  }
+  
+  .baby-card {
+    @apply bg-white/80 backdrop-blur-sm border border-pink-100 shadow-lg shadow-pink-100/20;
+  }
+  
+  .baby-button {
+    @apply bg-gradient-to-r from-pink-400 to-pink-500 hover:from-pink-500 hover:to-pink-600 text-white font-medium rounded-full px-6 py-3 transition-all duration-300 shadow-lg shadow-pink-200/50 hover:shadow-xl hover:shadow-pink-300/50;
+  }
+  
+  .baby-text-gradient {
+    background: linear-gradient(135deg, rgb(244 114 182) 0%, rgb(147 51 234) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }
